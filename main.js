@@ -9,7 +9,7 @@ function mostrarComissao(){
 
     const salario = valor.value * 0.08
 
-    resultado.textContent = `${nome.value} o valor das venda é: ${valor.value} e seu é;${salario}`
+    resultado.textContent = `${nome.value} o valor das venda é: ${Number(valor.value).toFixed(2)} e seu salario é: ${Number(salario).toFixed(2)}`
 }
 
 
